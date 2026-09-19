@@ -1,5 +1,3 @@
-# AlertFlow Roadmap
-
 Our goal is to keep AlertFlow lightweight, focused, and easy to run. Here are the core features we are currently planning:
 
 - [ ] **Shareable Config Links:** Ability to generate a shareable URL that encodes your current YAML configuration. This allows you to easily share complex routing trees with teammates over Slack or attach them to GitHub issues for debugging.
