@@ -1,4 +1,3 @@
----
 
 **AlertFlow** is an open-source visualizer and testing engine for Prometheus Alertmanager.
 
